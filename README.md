@@ -27,7 +27,7 @@ The home page groups the labs under four headings.
 | **My algorithm** | Write a problem, code your own algorithm in pseudocode, and test it with Normal, Boundary, Extreme and Abnormal test cases. |
 | **AlgoLens** | Step through bubble, selection and insertion sort, and linear and binary search, one comparison at a time, with real-world data. |
 | **BigO** | Compare how O(1), O(log n), O(n), O(n log n) and O(n²) grow, and measure the Big O of your own pseudocode. |
-| **CallStack** | Step through a recursive function, watch each call wait on the stack and then unwind, and cause a stack overflow on purpose. |
+| **CallStack** | Play the Tower of Hanoi (drag the disks, every move is checked, 8 test-yourself challenges), then watch recursion solve it on the call stack. Step through recursive functions, cause a stack overflow on purpose, and write and run your own recursive functions from real-world story problems in My recursion. |
 | **DataStruct** | Push, pop, enqueue and insert, and watch stacks, queues and linked lists (singly, doubly, circular) change. 18 real-world examples and 15 challenges. |
 | **ADT Lab** | Insert, delete and search in a binary search tree, try in-order, pre-order and post-order traversal, watch a hash table handle collisions, and combine sets. |
 | **FSMBuilder** | Build a state machine from its transition table and test which input strings it accepts. |
@@ -80,6 +80,21 @@ Other things the labs have in common:
 - **Direct links to a lab:** add its name after `#`, for example `https://computra.org/#sql`, `#os`, `#ctrl` or `#mine` (My algorithm).
 - **Phones, tablets and computers:** every lab fits a phone screen, and works with touch, a mouse or a keyboard. Dark mode follows the device setting.
 
+## Story problems: start with a story
+
+Every lab has a yellow **Story** button in its key idea bar. It opens a short story problem that builds algorithmic thinking before students touch the controls:
+
+- **The story** and its **rules** (for example, the three game rules of the Tower of Hanoi).
+- **Your mission**: one clear goal to reach in the lab.
+- **Think it through**: four prompts, each named after a thinking skill: *Start small*, *Break it down* (decomposition), *Spot the pattern* (pattern recognition), *Leave out details* (abstraction) and *Write the steps* (algorithm design).
+- **Hints**, shown one at a time, so students only take the help they need.
+- **Start the mission** opens the right screen of the lab.
+
+## Tower of Hanoi and My recursion (CallStack)
+
+- **Tower of Hanoi:** the temple story and its three game rules sit above the pegs. Students drag the top disk to another peg (or tap a peg, then tap where it goes). With **Check my steps** on, every move is marked ✓ (a best move) or + (allowed, but it adds extra moves), and the counter shows the fewest moves left from any position. **Show best move** draws an arrow for the next best move. **Test yourself** has 8 challenges, from a 2-disk warm-up to finishing from half-way, fixing a slow start and predicting the moves for 5 disks. **Watch recursion** then solves the puzzle move by move beside the code and the call stack, with the three-step recipe highlighted: move n − 1 disks out of the way, move the biggest disk, move the n − 1 disks back on top.
+- **My recursion:** seven story problems (climbing stairs, the king's chessboard, check digits, palindromes, party handshakes, nesting dolls, and *My own story*). Students replace each ??? in a starter function, or write their own FUNCTION or PROCEDURE, press **Run** to watch every call on the stack, and press **Run all tests**. They can add their own tests. Clear messages explain common mistakes such as a missing ENDIF, a path with no RETURN or a missing base case (stack overflow).
+
 ## My algorithm: write and test your own
 
 Open **My algorithm** from its tile on the home page, from **Go to My algorithm** in Pseudocode Studio's bottom bar, or from **Write it in pseudocode** in AlgoLens and DataStruct.
@@ -124,7 +139,16 @@ Planned next, depending on feedback:
 
 - A short guided first task in the labs students find hardest.
 - More ways for students to keep their work (My algorithm can already save to a file).
+- More story problems in each lab, chosen with teachers.
 - More labs, chosen from teacher feedback. Ideas so far: binary and hexadecimal, encryption, compilers and interpreters, and more machine learning (decision trees, genetic algorithms).
+
+## Website files
+
+- `index.html`: the whole web app in one file.
+- `labs/…/index.html`: a short guide page for each lab, so search engines can find every lab by name.
+- `images/`: screenshots for the lab guides and the picture shown when the site is shared.
+- `sitemap.xml` and `robots.txt`: tell search engines which pages to index.
+- `404.html`: the page shown for a broken link. `favicon.svg`: the tab icon. `CNAME`: the custom domain, computra.org.
 
 ## Contributing
 

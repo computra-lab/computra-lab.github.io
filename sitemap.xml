@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://computra.org/</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority></url>
+  <url><loc>https://computra.org/labs/pseudocode-studio/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/my-algorithm/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/sorting-and-searching-algorithms/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/big-o-notation/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/recursion-tower-of-hanoi/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/stack-queue-linked-list/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/binary-search-tree-hash-table/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/finite-state-machine/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/logic-gates-simulator/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/karnaugh-map/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/cpu-fetch-decode-execute/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/cpu-scheduling-deadlock/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/control-systems-feedback/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/database-normalisation/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/sql-query-simulator/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/machine-learning-simulator/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://computra.org/labs/network-routing-packets/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+</urlset>
